@@ -2,8 +2,8 @@
 
 > One API to rule all AIs — Multi-LLM Bridge for Home Assistant
 
-[![HACS Validation](https://github.com/iAlias/HA-AI-Universal/actions/workflows/hacs.yaml/badge.svg)](https://github.com/iAlias/HA-AI-Universal/actions/workflows/hacs.yaml)
-[![Hassfest Validation](https://github.com/iAlias/HA-AI-Universal/actions/workflows/hassfest.yaml/badge.svg)](https://github.com/iAlias/HA-AI-Universal/actions/workflows/hassfest.yaml)
+[![HACS Validation](https://github.com/iAlias/HAAIUniversal/actions/workflows/hacs.yaml/badge.svg)](https://github.com/iAlias/HAAIUniversal/actions/workflows/hacs.yaml)
+[![Hassfest Validation](https://github.com/iAlias/HAAIUniversal/actions/workflows/hassfest.yaml/badge.svg)](https://github.com/iAlias/HAAIUniversal/actions/workflows/hassfest.yaml)
 
 HA AI Universal is a Home Assistant custom integration that provides a **universal wrapper** for multiple AI providers. Use a single API to interact with any supported LLM, with automatic fallback if a provider fails.
 
@@ -148,7 +148,7 @@ logger:
 ## How to create a dev environment
 
 ```bash
-git clone https://github.com/iAlias/HA-AI-Universal.git
+git clone https://github.com/iAlias/HAAIUniversal.git
 cd HA-AI-Universal
 pip install -e ".[dev]"
 ```

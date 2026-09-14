@@ -2,10 +2,10 @@
   "domain": "ha_ai_universal",
   "name": "HA AI Universal",
   "codeowners": ["@iAlias"],
-  "documentation": "https://github.com/iAlias/HA-AI-Universal",
+  "documentation": "https://github.com/iAlias/HAAIUniversal",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/iAlias/HA-AI-Universal/issues",
+  "issue_tracker": "https://github.com/iAlias/HAAIUniversal/issues",
   "requirements": ["requests>=2.31.0"],
   "version": "0.1.1"
 }
